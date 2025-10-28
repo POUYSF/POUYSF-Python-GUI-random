@@ -19,9 +19,10 @@ python guess-number.py
  - **random**
 
 ## 📷 Preview  
-![App Screenshot](https://github.com/POUYSF/POUYSF-Python-GUI-random/assets/appshot.png)
+![App Screenshot](https://github.com/POUYSF/POUYSF-Python-GUI-random/raw/main/appshot.png)
 
 ## 👨‍💻 Author
 **Pouya**  
 [GitHub Profile →](https://github.com/POUYSF)
+
 
