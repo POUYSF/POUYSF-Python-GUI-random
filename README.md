@@ -1,4 +1,3 @@
-بازم جدا جدا فرستاد# 🎲 Guess the Number — Tkinter Game
 A simple and fun Python game built with **Tkinter** where the user tries to guess a randomly generated number between **1 and 6**. It features a clean graphical interface, instant feedback, and input validation to ensure valid guesses. This project demonstrates basic GUI programming concepts in Python using the `tkinter` and `random` modules.
 
 ## 🧩 Features
@@ -25,3 +24,4 @@ python guess-number.py
 ## 👨‍💻 Author
 **Pouya**  
 [GitHub Profile →](https://github.com/POUYSF)
+
